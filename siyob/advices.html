@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio of Boburjon Akramjonovich - Web Developer">
+    <title>Barakafit</title>
+    <link rel="icon" href="./images1/logo.png">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <img src="./images1/logo.png" alt="logo" style="width: 4vw; margin-right: 10px; border-radius: 50%;">
+            <a class="navbar-brand" href="#home">Barakafit</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav" >
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./index.html">Bosh sahifa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./delivering.html">Yetkazib berish</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./advices.html">Maslahatlar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./contact.html">Aloqa</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Maslahatlar va Foydali Ma'lumotlar</h2>
+                <p class="lead text-muted">Tovuq mahsulotlari haqida professional maslahatlar va foydali ma'lumotlar</p>
+            </div>
+
+            <!-- Advice Categories -->
+            <div class="row mb-5">
+                <div class="col-12">
+                    <div class="text-center">
+                        <div class="btn-group flex-wrap" role="group" aria-label="Advice categories">
+                            <button type="button" class="btn btn-outline-primary advice-filter active" data-category="all">Barchasi</button>
+                            <button type="button" class="btn btn-outline-primary advice-filter" data-category="nutrition">Parhez va ozish</button>
+                            <button type="button" class="btn btn-outline-primary advice-filter" data-category="cooking">Pishirish texnikasi</button>
+                            <button type="button" class="btn btn-outline-primary advice-filter" data-category="health">Sog'liq va foydalilik</button>
+                            <button type="button" class="btn btn-outline-primary advice-filter" data-category="selection">Tanlash va saqlash</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4" id="advice-container">
+                <!-- Advice 1 -->
+                <div class="col-lg-4 col-md-6 advice-card" data-category="nutrition">
+                    <div class="card h-100 advice-card-inner">
+                        <div class="position-relative">
+                            <img src="./images/Tovuq-parhez-Siyob.jpg" class="card-img-top" alt="Parhez maslahati">
+                            <div class="advice-badge">Parhez</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="advice-meta mb-2">
+                                <span class="badge bg-primary me-2">Parhez va ozish</span>
+                                <small class="text-muted">5 daqiqa o'qish</small>
+                            </div>
+                            <h5 class="card-title">Tovuq go'shti ozishda va parhezda yordam beradimi?</h5>
+                            <p class="card-text">Tovuq go'shti – bu past kaloriyali, lekin yuqori proteinli mahsulot bo'lib, ozish va parhezda muvaffaqiyatli natijalarga erishish uchun ajoyib tanlovdir.</p>
+                            <div class="advice-features">
+                                <small class="text-muted">
+                                    <i class="fas fa-check text-success me-1"></i>Past kaloriya
+                                    <i class="fas fa-check text-success me-1 ms-2"></i>Yuqori protein
+                                    <i class="fas fa-check text-success me-1 ms-2"></i>Oson hazm
+                                </small>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <a href="https://youtu.be/qyomWr_C_jA?si=tiTHhimPVSFegxxS" class="btn btn-primary btn-sm" target="_blank">
+                                <i class="fas fa-play me-1"></i>Videoni ko'rish
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advice 2 -->
+                <div class="col-lg-4 col-md-6 advice-card" data-category="selection">
+                    <div class="card h-100 advice-card-inner">
+                        <div class="position-relative">
+                            <img src="./images/Tovuq-goshti-tanlash.jpg" class="card-img-top" alt="Tanlash maslahati">
+                            <div class="advice-badge">Tanlash</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="advice-meta mb-2">
+                                <span class="badge bg-warning me-2">Tanlash va saqlash</span>
+                                <small class="text-muted">3 daqiqa o'qish</small>
+                            </div>
+                            <h5 class="card-title">Tovuq go'shti tanlashning asosiy qoidasi!</h5>
+                            <p class="card-text">"Yangi va hozir tayyorlangan tovuq go'shti – har doim yengil pushti rangda, xushbo'y va qo'lga tekkanda qayim bo'ladi!"</p>
+                            <div class="advice-features">
+                                <small class="text-muted">
+                                    <i class="fas fa-eye text-info me-1"></i>Rang tekshirish
+                                    <i class="fas fa-hand-paper text-info me-1 ms-2"></i>Qayim tekshirish
+                                    <i class="fas fa-nose text-info me-1 ms-2"></i>Hid tekshirish
+                                </small>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <a href="https://youtu.be/8OKTAedgFYg?si=JzW7Nzb9K9Qfwk3r" class="btn btn-warning btn-sm" target="_blank">
+                                <i class="fas fa-play me-1"></i>Videoni ko'rish
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advice 3 -->
+                <div class="col-lg-4 col-md-6 advice-card" data-category="cooking">
+                    <div class="card h-100 advice-card-inner">
+                        <div class="position-relative">
+                            <img src="./images/Tovuq-qaysi-qismi-Siyob.jpg" class="card-img-top" alt="Pishirish maslahati">
+                            <div class="advice-badge">Pishirish</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="advice-meta mb-2">
+                                <span class="badge bg-success me-2">Pishirish texnikasi</span>
+                                <small class="text-muted">4 daqiqa o'qish</small>
+                            </div>
+                            <h5 class="card-title">Tovuq go'shti qaysi ovqatlarga to'g'ri keladi?</h5>
+                            <p class="card-text">Tovuq go'shti yengil, yog'siz va oson hazm bo'ladigan mahsulot bo'lib, turli xil taomlar tayyorlash uchun ajoyib mos keladi.</p>
+                            <div class="advice-features">
+                                <small class="text-muted">
+                                    <i class="fas fa-utensils text-success me-1"></i>Turli taomlar
+                                    <i class="fas fa-fire text-success me-1 ms-2"></i>Oson pishirish
+                                    <i class="fas fa-heart text-success me-1 ms-2"></i>Sog'liq uchun foydali
+                                </small>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <a href="https://youtu.be/v0o1kV-qfVI" class="btn btn-success btn-sm" target="_blank">
+                                <i class="fas fa-play me-1"></i>Videoni ko'rish
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advice 4 -->
+                <div class="col-lg-4 col-md-6 advice-card" data-category="health">
+                    <div class="card h-100 advice-card-inner">
+                        <div class="position-relative">
+                            <img src="./images/Tovuq-goshti-tanlash.jpg" class="card-img-top" alt="Sog'liq maslahati">
+                            <div class="advice-badge">Sog'liq</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="advice-meta mb-2">
+                                <span class="badge bg-info me-2">Sog'liq va foydalilik</span>
+                                <small class="text-muted">6 daqiqa o'qish</small>
+                            </div>
+                            <h5 class="card-title">Tovuq go'shtining sog'liq uchun foydalari</h5>
+                            <p class="card-text">Tovuq go'shti protein, vitamin va mineral boyligi bilan to'ldirilgan bo'lib, sog'liqni yaxshilash va immunitetni mustahkamlash uchun ajoyib mahsulotdir.</p>
+                            <div class="advice-features">
+                                <small class="text-muted">
+                                    <i class="fas fa-dumbbell text-info me-1"></i>Protein boy
+                                    <i class="fas fa-shield-alt text-info me-1 ms-2"></i>Immunitet
+                                    <i class="fas fa-heart text-info me-1 ms-2"></i>Yurak sog'ligi
+                                </small>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <button class="btn btn-info btn-sm" onclick="showAdviceModal('health')">
+                                <i class="fas fa-book-open me-1"></i>Batafsil o'qish
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advice 5 -->
+                <div class="col-lg-4 col-md-6 advice-card" data-category="cooking">
+                    <div class="card h-100 advice-card-inner">
+                        <div class="position-relative">
+                            <img src="./images/Marinovka-Siyob.jpg" class="card-img-top" alt="Marinad maslahati">
+                            <div class="advice-badge">Marinad</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="advice-meta mb-2">
+                                <span class="badge bg-success me-2">Pishirish texnikasi</span>
+                                <small class="text-muted">7 daqiqa o'qish</small>
+                            </div>
+                            <h5 class="card-title">Tovuq go'shtini marinadlashning sirlari</h5>
+                            <p class="card-text">To'g'ri marinadlash texnikasi orqali tovuq go'shtini yumshoq, mazali va xushbo'y qilish mumkin. Maxsus retseptlar va maslahatlar.</p>
+                            <div class="advice-features">
+                                <small class="text-muted">
+                                    <i class="fas fa-flask text-success me-1"></i>Marinad retsepti
+                                    <i class="fas fa-clock text-success me-1 ms-2"></i>Vaqt tekshirish
+                                    <i class="fas fa-star text-success me-1 ms-2"></i>Mazali natija
+                                </small>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <button class="btn btn-success btn-sm" onclick="showAdviceModal('marinad')">
+                                <i class="fas fa-book-open me-1"></i>Batafsil o'qish
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advice 6 -->
+                <div class="col-lg-4 col-md-6 advice-card" data-category="nutrition">
+                    <div class="card h-100 advice-card-inner">
+                        <div class="position-relative">
+                            <img src="./images/Tovuq-parhez-Siyob.jpg" class="card-img-top" alt="Kaloriya maslahati">
+                            <div class="advice-badge">Kaloriya</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="advice-meta mb-2">
+                                <span class="badge bg-primary me-2">Parhez va ozish</span>
+                                <small class="text-muted">4 daqiqa o'qish</small>
+                            </div>
+                            <h5 class="card-title">Tovuq go'shtidagi kaloriya miqdori</h5>
+                            <p class="card-text">Tovuq go'shtining turli qismlarida qancha kaloriya borligini bilish va parhez rejasini to'g'ri tuzish uchun foydali ma'lumotlar.</p>
+                            <div class="advice-features">
+                                <small class="text-muted">
+                                    <i class="fas fa-calculator text-primary me-1"></i>Kaloriya hisobi
+                                    <i class="fas fa-chart-line text-primary me-1 ms-2"></i>Parhez rejasi
+                                    <i class="fas fa-weight text-primary me-1 ms-2"></i>Ozish maslahati
+                                </small>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <button class="btn btn-primary btn-sm" onclick="showAdviceModal('calories')">
+                                <i class="fas fa-book-open me-1"></i>Batafsil o'qish
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-primary btn-lg" onclick="loadMoreAdvice()">
+                    <i class="fas fa-plus me-2"></i>Ko'proq maslahatlar ko'rish
+                </button>
+            </div>
+        </div>
+    </section>
+
+    
+<!-- Footer -->
+    <footer class="bg-dark text-white">
+        <!-- Main Footer Content -->
+        <div class="container py-5">
+            <div class="row g-4">
+                <!-- Company Info -->
+                <div class="col-6">
+                    <div class="footer-section">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="./images1/logo.png" alt="Siyob Logo" style="width: 50px; height: 50px; border-radius: 50%; margin-right: 15px;">
+                            <h5 class="mb-0 text-white">BarakaFit</h5>
+                        </div>
+                        <!-- <p class="text-muted mb-3">Qarshi shahar bo'ylab tabiiy va ekologik taomlarlarni yetkazib berish xizmati</p> -->
+                        <!-- <div class="contact-info">
+                            <p class="mb-2"><i class="fas fa-map-marker-alt me-2 text-primary"></i>Eski Shahar, Korzinka yaqini, Qarshi</p>
+                            <p class="mb-2"><i class="fas fa-phone me-2 text-success"></i><a href="tel:+998976120107" class="text-white text-decoration-none">+998 97 612 01 07</a></p>
+                            <p class="mb-0"><i class="fas fa-envelope me-2 text-warning"></i><a href="mailto:boburjonabduganiyev83@gmail.com" class="text-white text-decoration-none">boburjonabduganiyev83@gmail.com</a></p>
+                        </div> -->
+                    </div>
+                </div>
+
+
+                <!-- Contact & Social -->
+                <!-- <div class="col-6 col-sm-6">
+                    <div class="footer-section">
+                        <h6 class="text-primary mb-3">Biz bilan bog'lanish</h6>
+                        <div class="mb-3">
+                            <p class="text-muted mb-2">Ish vaqti:</p>
+                            <small class="text-muted">Dushanba - Shanba: <br> 8:00 - 22:00</small><br>
+                            <small class="text-muted">Shanba - Yakshanba: 9:00 - 20:00</small>
+                        </div> -->
+                        
+                        <!-- Social Media -->
+                        <!-- <div class="mb-3">
+                            <p class="text-muted mb-2">Ijtimoiy tarmoqlar:</p>
+                            <div class="social-links-footer">
+                                <a href="https://t.me/Saidamir0911" class="social-link-footer telegram" target="_blank">
+                                    <i class="fab fa-telegram"></i>
+                                </a>
+                                <a href="#" class="social-link-footer instagram" target="_blank">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="social-link-footer facebook" target="_blank">
+                                    <i class="fab fa-facebook"></i>
+                                </a>
+                                <a href="#" class="social-link-footer youtube" target="_blank">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div> -->
+
+                        <!-- Telegram Group -->
+                        <div class="telegram-group">
+                            <!-- <p class="text-muted mb-2">Telegram guruhimizga qo'shiling:</p> -->
+                            <a href="https://t.me/Barakafit" class="btn btn-primary btn-lg w-100" target="_blank">
+                                <i class="fab fa-telegram me-2"></i>Telegram guruhiga qo'shilish
+                            </a>
+                            <!-- <small class="text-muted d-block mt-2">
+                                <i class="fas fa-info-circle me-1"></i>
+                                Yangi mahsulotlar va maxsus takliflar haqida birinchi bo'lib bilib oling
+                            </small> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="border-top border-secondary">
+            <div class="container py-3">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="mb-0 text-white">&copy; 2025 Barakafit. Barcha huquqlar himoyalangan.</p>
+                    </div>
+                    <!-- <div class="col-md-6 text-md-end">
+                        <div class="footer-links">
+                            <a href="#" class="text-muted text-decoration-none me-3">Maxfiylik siyosati</a>
+                            <a href="#" class="text-muted text-decoration-none me-3">Foydalanish shartlari</a>
+                            <a href="#" class="text-muted text-decoration-none">Cookie siyosati</a>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="./main.js"></script>
+</body>
+</html>

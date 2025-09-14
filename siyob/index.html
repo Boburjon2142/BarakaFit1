@@ -1,0 +1,2094 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio of Boburjon Akramjonovich - Web Developer">
+    <title>Barakafit</title>
+    <link rel="icon" href="./images1/logo.png">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./main.css">
+    <style>
+        :root {
+    --primary-color: #3498db; /* Blue accent color - can be changed to green (#2ecc71) or another */
+    --secondary-color: #2c3e50;
+    --light-color: #ecf0f1;
+    --dark-color: #2c3e50;
+    --gray-color: #95a5a6;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    padding-top: 56px; /* For fixed navbar */
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    color: var(--dark-color);
+}
+
+/* Navigation */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="%23ffffff" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="%23ffffff" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="%23ffffff" opacity="0.1"/><circle cx="10" cy="60" r="0.5" fill="%23ffffff" opacity="0.1"/><circle cx="90" cy="40" r="0.5" fill="%23ffffff" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+    opacity: 0.3;
+    z-index: 1;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Hero Badge */
+.hero-badge .badge {
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 25px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Hero Title */
+.hero-title {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #2c3e50, #3498db);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: #6c757d;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+/* Hero Features */
+.hero-features {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    color: #2c3e50;
+    transition: all 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateX(5px);
+    color: var(--primary-color);
+}
+
+.feature-item i {
+    font-size: 1.2rem;
+}
+
+/* Hero Buttons */
+.hero-buttons .btn {
+    border-radius: 25px;
+    font-weight: 600;
+    padding: 12px 25px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.hero-buttons .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.hero-buttons .btn-primary {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    border: none;
+}
+
+.hero-buttons .btn-outline-primary {
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+.hero-buttons .btn-outline-primary:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+.hero-buttons .btn-success {
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+    border: none;
+}
+
+/* Hero Stats */
+.hero-stats {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+}
+
+.stat-item h4 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.stat-item small {
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Floating Elements */
+.floating-elements {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.floating-element {
+    position: absolute;
+    font-size: 2rem;
+    color: rgba(52, 152, 219, 0.1);
+    animation: float 6s ease-in-out infinite;
+}
+
+.floating-element.element-1 {
+    top: 20%;
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.floating-element.element-2 {
+    top: 60%;
+    right: 15%;
+    animation-delay: 2s;
+}
+
+.floating-element.element-3 {
+    top: 40%;
+    right: 5%;
+    animation-delay: 4s;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(10deg); }
+}
+
+/* Hero Carousel Styling */
+#heroCarousel {
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    border: 2px solid #262728;
+}
+
+.hero-carousel-img {
+    height: 320px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.carousel-caption {
+    background: linear-gradient(transparent, rgba(0,0,0,0.7));
+    border-radius: 0 0 40px 40px;
+    padding: 20px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.carousel-caption h5 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.carousel-caption p {
+    font-size: 1rem;
+    margin-bottom: 0;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+}
+
+.carousel-indicators {
+    bottom: 10px;
+}
+
+.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 0 5px;
+    background-color: rgba(255,255,255,0.5);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.carousel-indicators button.active {
+    background-color: var(--primary-color);
+    transform: scale(1.2);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 50px;
+    height: 50px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: all 0.3s ease;
+}
+
+.carousel-control-prev {
+    left: 15px;
+}
+
+.carousel-control-next {
+    right: 15px;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background: rgba(0,0,0,0.6);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Sections */
+section {
+    padding: 80px 0;
+}
+
+.bg-light {
+    background-color: var(--light-color) !important;
+}
+
+/* Cards */
+.card {
+    border: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline-primary {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Progress Bars */
+.progress {
+    height: 8px;
+    border-radius: 4px;
+}
+
+.progress-bar {
+    background-color: var(--primary-color);
+}
+
+/* Contact Form */
+.form-control {
+    padding: 10px 15px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+/* Social Icons */
+.social-links a {
+    color: var(--dark-color);
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+}
+
+/* Filter Buttons */
+.filter-btn {
+    margin: 0 5px;
+    border-radius: 25px;
+    padding: 8px 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.filter-btn.active {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: white;
+}
+
+/* Product Card Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.product-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Modal Styling */
+.modal-content {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.modal-header {
+    background: linear-gradient(135deg, var(--primary-color), #2980b9);
+    color: white;
+    border-radius: 15px 15px 0 0;
+}
+
+.modal-title {
+    font-weight: 600;
+}
+
+.modal-body img {
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#modalCharacteristics li {
+    padding: 5px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+#modalCharacteristics li:last-child {
+    border-bottom: none;
+}
+
+#modalPrice {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+}
+
+/* Delivery Section Styling */
+.delivery-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+
+.delivery-icon:hover {
+    transform: scale(1.1);
+}
+
+.delivery-card {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    border-radius: 15px;
+}
+
+.delivery-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.delivery-avatar {
+    transition: transform 0.3s ease;
+}
+
+.delivery-card:hover .delivery-avatar {
+    transform: scale(1.1);
+}
+
+.delivery-info p {
+    font-size: 0.9rem;
+}
+
+.delivery-info a {
+    font-weight: 500;
+}
+
+.delivery-info a:hover {
+    text-decoration: underline !important;
+}
+
+/* Delivery Zone Cards */
+.card-header {
+    border-radius: 15px 15px 0 0 !important;
+    font-weight: 600;
+}
+
+.card-header i {
+    font-size: 1.2rem;
+}
+
+/* Advice Section Styling */
+.advice-card-inner {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.advice-card-inner:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.advice-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: linear-gradient(135deg, var(--primary-color), #2980b9);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.advice-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.advice-features {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.advice-features i {
+    font-size: 0.8rem;
+}
+
+.advice-filter {
+    margin: 2px;
+    border-radius: 25px;
+    padding: 8px 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.advice-filter:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.advice-filter.active {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: white;
+}
+#heroCarousel{
+    margin-top: 20px;
+}
+
+/* Advice Card Animations */
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.advice-card {
+    animation: slideInUp 0.6s ease-out;
+}
+
+/* Responsive adjustments for advice section */
+@media (max-width: 768px) {
+    .advice-filter {
+        margin: 1px;
+        padding: 6px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .advice-meta {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .advice-meta .badge {
+        margin-bottom: 5px;
+    }
+    #home{
+        display: none;
+    }
+    .carousel-indicators{
+        display: none;
+    }
+    #filtrb{
+        display: none;
+    }
+}
+
+/* Contact Section Styling */
+.contact-info-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.contact-info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.contact-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+
+.contact-info-card:hover .contact-icon {
+    transform: scale(1.1);
+}
+
+.contact-form-card {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.contact-form-card .card-header {
+    border-radius: 15px 15px 0 0 !important;
+    font-weight: 600;
+}
+
+.form-control, .form-select {
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--dark-color);
+    margin-bottom: 8px;
+}
+
+/* Social Links Styling */
+.social-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.social-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+.social-link:hover {
+    transform: translateY(-3px);
+    text-decoration: none;
+}
+
+.social-link.telegram:hover {
+    background: #0088cc;
+    color: white;
+}
+
+.social-link.instagram:hover {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    color: white;
+}
+
+.social-link.facebook:hover {
+    background: #1877f2;
+    color: white;
+}
+
+.social-link.youtube:hover {
+    background: #ff0000;
+    color: white;
+}
+
+.social-link span {
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+/* Business Hours Styling */
+.business-hours {
+    font-size: 0.95rem;
+}
+
+.business-hours .d-flex {
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.business-hours .d-flex:last-child {
+    border-bottom: none;
+}
+
+/* Map Styling */
+iframe {
+    border-radius: 0 0 15px 15px;
+}
+
+/* Quick Contact Buttons */
+.btn-outline-success:hover,
+.btn-outline-primary:hover,
+.btn-outline-warning:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Form Validation Styling */
+.form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.form-control.is-valid {
+    border-color: #28a745;
+}
+
+.invalid-feedback {
+    display: block;
+    font-size: 0.875rem;
+    color: #dc3545;
+}
+
+.valid-feedback {
+    display: block;
+    font-size: 0.875rem;
+    color: #28a745;
+}
+
+/* Responsive adjustments for contact section */
+@media (max-width: 768px) {
+    .contact-info-card {
+        padding: 20px 15px;
+    }
+    
+    .social-links {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    .social-link {
+        flex-direction: row;
+        justify-content: flex-start;
+        padding: 10px 15px;
+    }
+    
+    .social-link i {
+        margin-right: 10px;
+    }
+    
+    .social-link span {
+        margin-top: 0;
+    }
+}
+
+/* Footer Styling */
+.footer-section {
+    height: 100%;
+}
+
+.footer-section h6 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: white !important;
+}
+
+.footer-section ul li a {
+    transition: color 0.3s ease;
+    color: white !important;
+}
+
+.footer-section ul li a:hover {
+    color: var(--primary-color) !important;
+}
+
+.contact-info p {
+    font-size: 0.9rem;
+    color: white !important;
+}
+
+.contact-info a {
+    transition: color 0.3s ease;
+    color: white !important;
+}
+
+.contact-info a:hover {
+    color: var(--primary-color) !important;
+}
+
+.footer-section p {
+    color: white !important;
+}
+
+.footer-section small {
+    color: white !important;
+}
+
+/* Footer Social Links */
+.social-links-footer {
+    display: flex;
+    gap: 10px;
+}
+
+.social-link-footer {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 1.2rem;
+}
+
+.social-link-footer:hover {
+    transform: translateY(-3px);
+    color: white;
+    text-decoration: none;
+}
+
+.social-link-footer.telegram:hover {
+    background: #0088cc;
+    box-shadow: 0 4px 15px rgba(0, 136, 204, 0.3);
+}
+
+.social-link-footer.instagram:hover {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    box-shadow: 0 4px 15px rgba(225, 48, 108, 0.3);
+}
+
+.social-link-footer.facebook:hover {
+    background: #1877f2;
+    box-shadow: 0 4px 15px rgba(24, 119, 242, 0.3);
+}
+
+.social-link-footer.youtube:hover {
+    background: #ff0000;
+    box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
+}
+
+/* Telegram Group Styling */
+.telegram-group p {
+    color: white !important;
+}
+
+.telegram-group small {
+    color: white !important;
+}
+
+.telegram-group .btn {
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    background: linear-gradient(135deg, #0088cc, #00a8ff);
+    border: none;
+    padding: 12px 20px;
+}
+
+.telegram-group .btn:hover {
+    background: linear-gradient(135deg, #00a8ff, #0088cc);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 136, 204, 0.4);
+    color: white;
+}
+
+.telegram-group .btn:focus {
+    box-shadow: 0 0 0 0.2rem rgba(0, 136, 204, 0.25);
+}
+
+/* Footer Links */
+.footer-links a {
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Footer Bottom */
+.border-top {
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+    .footer-section {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    
+    .social-links-footer {
+        justify-content: center;
+    }
+    
+    .telegram-group .btn {
+        font-size: 0.9rem;
+        padding: 10px 15px;
+    }
+    
+    .footer-links {
+        text-align: center;
+        margin-top: 1rem;
+    }
+    
+    .footer-links a {
+        display: block;
+        margin-bottom: 5px;
+    }
+}
+
+/* Filter Button Group Responsive */
+@media (max-width: 768px) {
+    .btn-group {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .filter-btn {
+        margin: 2px 0;
+        width: 100%;
+    }
+    
+    .modal-dialog {
+        margin: 10px;
+    }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 60px 0;
+        text-align: center;
+    }
+    
+    .hero-section img {
+        margin-top: 30px;
+    }
+    
+    section {
+        padding: 60px 0;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .hero-features {
+        padding: 15px;
+    }
+    
+    .feature-item {
+        font-size: 0.9rem;
+    }
+    
+    .hero-buttons .btn {
+        font-size: 0.9rem;
+        padding: 10px 20px;
+        margin-bottom: 10px;
+    }
+    
+    .hero-stats {
+        padding: 15px;
+    }
+    
+    .stat-item h4 {
+        font-size: 1.5rem;
+    }
+    
+    .stat-item small {
+        font-size: 0.75rem;
+    }
+    
+    #heroCarousel {
+        border-radius: 20px;
+        margin-top: 20px;
+    }
+    
+    .hero-carousel-img {
+        height: 260px;
+    }
+    
+    .carousel-caption h5 {
+        font-size: 1.2rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+    
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .carousel-control-prev {
+        left: 10px;
+    }
+    
+    .carousel-control-next {
+        right: 10px;
+    }
+    
+    .floating-element {
+        font-size: 1.5rem;
+    }
+}
+
+@media (min-width: 769px) {
+    #filtrs{
+        display: none;
+    }
+}
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <img src="./images1/logo.png" alt="logo" style="width: 4vw; margin-right: 10px; border-radius: 50%;">
+            <a class="navbar-brand" href="#home">Barakafit</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav" >
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./index.html">Bosh sahifa</a>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="./delivering.html">Yetkazib berish</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./advices.html">Maslahatlar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./contact.html">Aloqa</a>
+                    </li> -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+        
+    <section class="hero-section bg-primary  py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bod mb-5 fw-bolder "><b>BarakaFit</b></h1>
+                    <p class="lead mb-4">Qarshi shahar bo'ylab tabiiy va ekologik taomlarlarni yetkazib berish xizmati. <br> <p class="text-muted" >To'y va marosimlar uchun ham buyurtma qabul qilamiz.</p></p>
+                    <a href="#projects" class="btn btn-success btn-lg px-4 me-2">Xarid qilish</a>
+                    <a href="./advices.html" class="btn btn-success btn-lg px-4">Ko'proq bilish</a>
+                </div>
+            <div id="carouselExampleCaptions" class=" slide col-lg-6">
+        
+        <div>
+            <div class="carousel-item active">
+            <img src="./images1/FamilyBucket.jpg" class="d-block w-100 img-fluid d-none d-lg-block" alt="carousel-image1" style="border-radius: 10px; border: 2px solid white; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);">
+            
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <div class="maxs" style="display: flex;">
+            <h2 class="text-center mb-5 col-8">Mahsulotlar</h2>
+            
+            <div class="text-center mb-5 col-4">
+            <div class="dropdown" id="filtrs">
+                <button class="btn btn-success dropdown-toggle" type="button" id="filterDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                Barchasi
+                </button>
+                <ul class="dropdown-menu" aria-labelledby="filterDropdown">
+                <li><a class="dropdown-item active filter-btn" href="#" data-filter="all">Barchasi</a></li>
+                <li><a class="dropdown-item filter-btn" href="#" data-filter="meat">Setlar</a></li>
+                <li><a class="dropdown-item filter-btn" href="#" data-filter="organs">Combo</a></li>
+                <li><a class="dropdown-item filter-btn" href="#" data-filter="marinated">Garnirlar</a></li>
+                <li><a class="dropdown-item filter-btn" href="#" data-filter="special">KFC uslubida</a></li>
+                </ul>
+            </div>
+            </div>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="text-center mb-5" id="filtrb">
+                <div class="filter-buttons d-flex justify-content-center flex-wrap gap-2">
+                    <button type="button" class="btn btn-primary active filter-btn active" data-filter="all">Barchasi</button>
+                    <button type="button" class="btn btn-outline-primary filter-btn" data-filter="meat">Setlar</button>
+                    <button type="button" class="btn btn-outline-primary filter-btn" data-filter="organs">Combo</button>
+                    <button type="button" class="btn btn-outline-primary filter-btn" data-filter="marinated">Garnirlar</button>
+                    <button type="button" class="btn btn-outline-primary filter-btn" data-filter="special">KFS uslubida</button>
+                </div>
+            </div>
+
+            
+            
+            <div class="row g-4" id="products-container">
+                <!-- Product 1 -->
+                <div class="col-6 col-md-3 product-card" data-category="meat">
+                    <div class="card h-100">
+                        <img src="./images1/Cheese set.jpg" class="card-img-top" alt="Pishloqli Set">
+                        <div class="card-body">
+                            <h5 class="card-title">Pishloqli Set</h5>
+                            <p class="card-text">35 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="col-6 col-md-3 product-card" data-category="organs">
+                    <div class="card h-100">
+                        <img src="./images1/SnackBox.png" class="card-img-top" alt="Tovuq jigari">
+                        <div class="card-body">
+                            <h5 class="card-title">Snack box</h5>
+                            <p class="card-text">30 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="col-6 col-md-3 product-card" data-category="marinated">
+                    <div class="card h-100">
+                        <img src="./images1/Fri.png" class="card-img-top" alt="Tovuq sonlari">
+                        <div class="card-body">
+                            <h5 class="card-title">Kartoshka fri</h5>
+                            <p class="card-text">15 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="col-6 col-md-3 product-card" data-category="meat">
+                    <div class="card h-100">
+                        <img src="./images1/Family set.png" class="card-img-top" alt="Tovuq bedri">
+                        <div class="card-body">
+                            <h5 class="card-title">Oilaviy Set</h5>
+                            <p class="card-text">70 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 5 -->
+                <div class="col-6 col-md-3 product-card" data-category="organs">
+                    <div class="card h-100">
+                        <img src="./images1/BigBox.png" class="card-img-top" alt="Tovuq yurak">
+                        <div class="card-body">
+                            <h5 class="card-title">Big box</h5>
+                            <p class="card-text">45 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="col-6 col-md-3 product-card" data-category="marinated">
+                    <div class="card h-100">
+                        <img src="./images1/Mashed.png" class="card-img-top" alt="Kartoshka pyure">
+                        <div class="card-body">
+                            <h5 class="card-title">Kartoshka pyure</h5>
+                            <p class="card-text">10 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 7 -->
+                <div class="col-6 col-md-3 product-card" data-category="meat">
+                    <div class="card h-100">
+                        <img src="./images1/Fisness set.png" class="card-img-top" alt="Fitness Set">
+                        <div class="card-body">
+                            <h5 class="card-title">Fitness Set</h5>
+                            <p class="card-text">35 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 8 -->
+                <div class="col-6 col-md-3 product-card" data-category="organs">
+                    <div class="card h-100">
+                        <img src="./images1/FamilyBucket.jpg" class="card-img-top" alt="Tovuq serdechka">
+                        <div class="card-body">
+                            <h5 class="card-title">Family bucket</h5>
+                            <p class="card-text">150 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 9 -->
+                <div class="col-6 col-md-3 product-card" data-category="special">
+                    <div class="card h-100">
+                        <img src="./images1/crispy.jpg" class="card-img-top" alt="KFC retsept">
+                        <div class="card-body">
+                            <h5 class="card-title">Qarsildoq tovuq</h5>
+                            <p class="card-text">5 donasi 60 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 10 -->
+                <!-- <div class="col-6 col-md-3 product-card" data-category="meat">
+                    <div class="card h-100">
+                        <img src="./images/Krilishki-Siyob.jpg" class="card-img-top" alt="Tovuq qanotlari">
+                        <div class="card-body">
+                            <h5 class="card-title">Tovuq qanotlari</h5>
+                            <p class="card-text">Yumshoq va mazali tovuq qanotlari - oilaviy ziyofatlar uchun ajoyib!</p>
+                        </div>
+                    </div>
+                </div> -->
+                
+                <!-- Product 11 -->
+                <div class="col-6 col-md-3 product-card" data-category="organs">
+                    <div class="card h-100">
+                        <img src="./images1/twister.png" class="card-img-top" alt="Tovuq sangdon">
+                        <div class="card-body">
+                            <h5 class="card-title">Twister roll</h5>
+                            <p class="card-text">40 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 12 -->
+                <div class="col-6 col-md-3 product-card" data-category="marinated">
+                    <div class="card h-100">
+                        <img src="./images1/Coleslaw.png" class="card-img-top" alt="Coleslaw">
+                        <div class="card-body">
+                            <h5 class="card-title">Coleslaw</h5>
+                            <p class="card-text">15 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 13 -->
+                <!-- <div class="col-6 col-md-3 product-card" data-category="meat">
+                    <div class="card h-100">
+                        <img src="./images/tovuq.jpg" class="card-img-top" alt="Butun tovuq">
+                        <div class="card-body">
+                            <h5 class="card-title">Butun tovuq</h5>
+                            <p class="card-text">To'liq butun tovuq - oilaviy ziyofatlar uchun ideal tanlov!</p>
+                        </div>
+                    </div>
+                </div> -->
+                
+                <!-- Product 14 -->
+                <div class="col-6 col-md-3 product-card" data-category="special">
+                    <div class="card h-100">
+                        <img src="./images1/Spicy.png" class="card-img-top" alt="Tovuq tushka">
+                        <div class="card-body">
+                            <h5 class="card-title">Spicy chicken</h5>
+                            <p class="card-text">6 donasi 65 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 15 -->
+                <!-- <div class="col-6 col-md-3 product-card" data-category="meat">
+                    <div class="card h-100">
+                        <img src="./images/Tovuq-parhez-Siyob.jpg" class="card-img-top" alt="Parhez tovuq">
+                        <div class="card-body">
+                            <h5 class="card-title">Parhez tovuq</h5>
+                            <p class="card-text">Ozish va parhez uchun maxsus tayyorlangan tovuq mahsulotlari!</p>
+                        </div>
+                    </div>
+                </div> -->
+                
+                <!-- Product 16 -->
+                <!-- <div class="col-6 col-md-3 product-card" data-category="organs">
+                    <div class="card h-100">
+                        <img src="./images/Tovuq-goshti-tanlash.jpg" class="card-img-top" alt="Tovuq ichaklari">
+                        <div class="card-body">
+                            <h5 class="card-title">Tovuq ichaklari</h5>
+                            <p class="card-text">Protein boyligi bilan to'ldirilgan tovuq ichaklari - mazali va foydali!</p>
+                        </div>
+                    </div>
+                </div> -->
+                
+                <!-- Product 17 -->
+                <div class="col-6 col-md-3 product-card" data-category="marinated">
+                    <div class="card h-100">
+                        <img src="./images1/smetanaga.jpg" class="card-img-top" alt="Marinadlangan qanot">
+                        <div class="card-body">
+                            <h5 class="card-title">Chesnochniy sous</h5>
+                            <p class="card-text">15 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 18 -->
+                <!-- <div class="col-6 col-md-3 product-card" data-category="meat">
+                    <div class="card h-100">
+                        <img src="./images/Golen-Siyob.jpg" class="card-img-top" alt="Tovuq oyoqlari">
+                        <div class="card-body">
+                            <h5 class="card-title">Tovuq oyoqlari</h5>
+                            <p class="card-text">Yumshoq va mazali tovuq oyoqlari - an'anaviy taomlar uchun!</p>
+                        </div>
+                    </div>
+                </div> -->
+                
+                <!-- Product 19 -->
+                <div class="col-6 col-md-3 product-card" data-category="special">
+                    <div class="card h-100">
+                        <img src="./images1/kotlet.png" class="card-img-top" alt="Maxsus sous">
+                        <div class="card-body">
+                            <h5 class="card-title">Tovuq katlet</h5>
+                            <p class="card-text">4 donasi 20 000 so'm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 20 -->
+                <!-- <div class="col-6 col-md-3 product-card" data-category="organs">
+                    <div class="card h-100">
+                        <img src="./images/Jigar-Siyob.jpg" class="card-img-top" alt="Tovuq o'pkasi">
+                        <div class="card-body">
+                            <h5 class="card-title">Tovuq o'pkasi</h5>
+                            <p class="card-text">Protein boyligi bilan to'ldirilgan tovuq o'pkasi - sog'liq uchun foydali!</p>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white">
+        <!-- Main Footer Content -->
+        <div class="container py-5">
+            <div class="row g-4">
+                <!-- Company Info -->
+                <div class="col-6">
+                    <div class="footer-section">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="./images1/logo.png" alt="Siyob Logo" style="width: 50px; height: 50px; border-radius: 50%; margin-right: 15px;">
+                            <h5 class="mb-0 text-white">BarakaFit</h5>
+                        </div>
+                        <!-- <p class="text-muted mb-3">Qarshi shahar bo'ylab tabiiy va ekologik taomlarlarni yetkazib berish xizmati</p> -->
+                        <!-- <div class="contact-info">
+                            <p class="mb-2"><i class="fas fa-map-marker-alt me-2 text-primary"></i>Eski Shahar, Korzinka yaqini, Qarshi</p>
+                            <p class="mb-2"><i class="fas fa-phone me-2 text-success"></i><a href="tel:+998976120107" class="text-white text-decoration-none">+998 97 612 01 07</a></p>
+                            <p class="mb-0"><i class="fas fa-envelope me-2 text-warning"></i><a href="mailto:boburjonabduganiyev83@gmail.com" class="text-white text-decoration-none">boburjonabduganiyev83@gmail.com</a></p>
+                        </div> -->
+                    </div>
+                </div>
+
+
+                <!-- Contact & Social -->
+                <!-- <div class="col-6 col-sm-6">
+                    <div class="footer-section">
+                        <h6 class="text-primary mb-3">Biz bilan bog'lanish</h6>
+                        <div class="mb-3">
+                            <p class="text-muted mb-2">Ish vaqti:</p>
+                            <small class="text-muted">Dushanba - Shanba: <br> 8:00 - 22:00</small><br>
+                            <small class="text-muted">Shanba - Yakshanba: 9:00 - 20:00</small>
+                        </div> -->
+                        
+                        <!-- Social Media -->
+                        <!-- <div class="mb-3">
+                            <p class="text-muted mb-2">Ijtimoiy tarmoqlar:</p>
+                            <div class="social-links-footer">
+                                <a href="https://t.me/Saidamir0911" class="social-link-footer telegram" target="_blank">
+                                    <i class="fab fa-telegram"></i>
+                                </a>
+                                <a href="#" class="social-link-footer instagram" target="_blank">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="social-link-footer facebook" target="_blank">
+                                    <i class="fab fa-facebook"></i>
+                                </a>
+                                <a href="#" class="social-link-footer youtube" target="_blank">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div> -->
+
+                        <!-- Telegram Group -->
+                        <div class="telegram-group">
+                            <!-- <p class="text-muted mb-2">Telegram guruhimizga qo'shiling:</p> -->
+                            <a href="https://t.me/Barakafit" class="btn btn-primary btn-lg w-100" target="_blank">
+                                <i class="fab fa-telegram me-2"></i>Telegram guruhiga qo'shilish
+                            </a>
+                            <!-- <small class="text-muted d-block mt-2">
+                                <i class="fas fa-info-circle me-1"></i>
+                                Yangi mahsulotlar va maxsus takliflar haqida birinchi bo'lib bilib oling
+                            </small> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="border-top border-secondary">
+            <div class="container py-3">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="mb-0 text-white">&copy; 2025 BarakaFit. Barcha huquqlar himoyalangan.</p>
+                    </div>
+                    <!-- <div class="col-md-6 text-md-end">
+                        <div class="footer-links">
+                            <a href="#" class="text-muted text-decoration-none me-3">Maxfiylik siyosati</a>
+                            <a href="#" class="text-muted text-decoration-none me-3">Foydalanish shartlari</a>
+                            <a href="#" class="text-muted text-decoration-none">Cookie siyosati</a>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="productModalLabel">Mahsulot tafsilotlari</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img id="modalImage" src="" class="img-fluid rounded" alt="Product Image">
+                        </div>
+                        <div class="col-md-6">
+                            <h4 id="modalTitle" class="mb-3"></h4>
+                            <div class="mb-3">
+                                <h5 class="text-primary">Narx: <span id="modalPrice" class="fw-bold"></span></h5>
+                            </div>
+                            <div class="mb-3">
+                                <h6>Mahsulot haqida:</h6>
+                                <ul id="modalCharacteristics" class="list-unstyled">
+                                </ul>
+                            </div>
+                            <!-- <div class="mb-3">
+                                <h6>Tavsif:</h6>
+                                <p id="modalDescription" class="text-muted"></p>
+                            </div>
+                            <div class="mb-3">
+                                <h6>Foydalilik:</h6>
+                                <p id="modalBenefits" class="text-success"></p>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Yopish</button>
+                    <button type="button" class="btn btn-success" href="tel:+998997050141">Buyurtma berish</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="./main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+	// Smooth scrolling for navigation links
+	document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+		anchor.addEventListener('click', function (e) {
+			e.preventDefault()
+
+			const targetId = this.getAttribute('href')
+			const targetElement = document.querySelector(targetId)
+
+			if (targetElement) {
+				window.scrollTo({
+					top: targetElement.offsetTop - 70,
+					behavior: 'smooth',
+				})
+			}
+		})
+	})
+
+	// Navbar background change on scroll
+	window.addEventListener('scroll', function () {
+		const navbar = document.querySelector('.navbar')
+		if (window.scrollY > 50) {
+			navbar.classList.add('navbar-scrolled')
+		} else {
+			navbar.classList.remove('navbar-scrolled')
+		}
+	})
+
+	// Contact form submission with validation
+	const contactForm = document.getElementById('contactForm')
+	if (contactForm) {
+		// Form validation
+		const nameInput = document.getElementById('name')
+		const phoneInput = document.getElementById('phone')
+		const emailInput = document.getElementById('email')
+		const messageInput = document.getElementById('message')
+		const agreeCheckbox = document.getElementById('agree')
+
+		// Phone number validation
+		phoneInput.addEventListener('input', function() {
+			let value = this.value.replace(/\D/g, '')
+			if (value.startsWith('998')) {
+				value = '+' + value
+			} else if (value.startsWith('9')) {
+				value = '+998' + value
+			}
+			this.value = value
+		})
+
+		// Real-time validation
+		function validateField(field, validator) {
+			const isValid = validator(field.value)
+			field.classList.toggle('is-valid', isValid && field.value.length > 0)
+			field.classList.toggle('is-invalid', !isValid && field.value.length > 0)
+			return isValid
+		}
+
+		// Validation functions
+		const validators = {
+			name: (value) => value.length >= 2,
+			phone: (value) => /^\+998[0-9]{9}$/.test(value),
+			email: (value) => value === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value),
+			message: (value) => value.length >= 10
+		}
+
+		// Add event listeners for validation
+		Object.keys(validators).forEach(fieldName => {
+			const field = document.getElementById(fieldName)
+			if (field) {
+				field.addEventListener('blur', () => {
+					validateField(field, validators[fieldName])
+				})
+				field.addEventListener('input', () => {
+					if (field.classList.contains('is-invalid')) {
+						validateField(field, validators[fieldName])
+					}
+				})
+			}
+		})
+
+		contactForm.addEventListener('submit', function (e) {
+			e.preventDefault()
+			
+			// Validate all fields
+			const isNameValid = validateField(nameInput, validators.name)
+			const isPhoneValid = validateField(phoneInput, validators.phone)
+			const isEmailValid = validateField(emailInput, validators.email)
+			const isMessageValid = validateField(messageInput, validators.message)
+			const isAgreed = agreeCheckbox.checked
+
+			if (isNameValid && isPhoneValid && isEmailValid && isMessageValid && isAgreed) {
+				// Show success message
+				showNotification('Rahmat! Xabaringiz muvaffaqiyatli yuborildi. Tez orada sizga javob beramiz.', 'success')
+			this.reset()
+				// Remove validation classes
+				document.querySelectorAll('.form-control').forEach(field => {
+					field.classList.remove('is-valid', 'is-invalid')
+				})
+			} else {
+				showNotification('Iltimos, barcha maydonlarni to\'g\'ri to\'ldiring va shartlarni qabul qiling.', 'error')
+			}
+		})
+	}
+
+	// Notification function
+	function showNotification(message, type) {
+		const notification = document.createElement('div')
+		notification.className = `alert alert-${type === 'success' ? 'success' : 'danger'} alert-dismissible fade show position-fixed`
+		notification.style.cssText = 'top: 20px; right: 20px; z-index: 9999; min-width: 300px;'
+		notification.innerHTML = `
+			${message}
+			<button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+		`
+		document.body.appendChild(notification)
+		
+		// Auto remove after 5 seconds
+		setTimeout(() => {
+			if (notification.parentNode) {
+				notification.remove()
+			}
+		}, 5000)
+	}
+
+	// Product filtering functionality
+	const filterButtons = document.querySelectorAll('.filter-btn')
+	const productCards = document.querySelectorAll('.product-card')
+
+	filterButtons.forEach(button => {
+		button.addEventListener('click', function() {
+			// Remove active class from all buttons
+			filterButtons.forEach(btn => btn.classList.remove('active'))
+			// Add active class to clicked button
+			this.classList.add('active')
+
+			const filterValue = this.getAttribute('data-filter')
+
+			productCards.forEach(card => {
+				if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+					card.style.display = 'block'
+					card.style.animation = 'fadeIn 0.5s ease-in'
+				} else {
+					card.style.display = 'none'
+				}
+			})
+		})
+	})
+
+	// Product data with prices and characteristics
+	const productData = {
+		'Pishloqli Set': {
+			image: './images1/Cheese set.jpg',
+			price: "35,000 so'm",
+			characteristics: [
+				'Pishloqli kotlet – 2 dona, ustida eritilgan pishloq bilan.',
+				'Sabzavotli pyure – gulkaram yoki qovoqdan tayyorlangan.',
+				'Coleslaw – karam va sabzi salati, mayonez/aralash sous bilan.',
+				'Yaxna ko‘k choy – 0.5 L.',
+			],
+			description:
+				"Sizga yumshoq, yoqimli ta'mli va to'yimli jo'ja boldir kerakmi? Bizda har bir donasi yangi, sog'lom va yuqori sifatli broyler jo'jalarining boldirlari mavjud!",
+			benefits: 'Yuqori protein miqdori, temir va B vitaminlari boyligi',
+		},
+		'Snack box': {
+			image: './images1/SnackBox.png',
+			price: "30,000 so'm",
+			characteristics: [
+				'2 dona chicken strips – qarsildoq, oltin rangda qovurilgan.',
+				'Fri kartoshka – issiq va tiniq qizargan.',
+				'0.5L yaxna ichimlik – plastik shishada (masalan, kola, choy yoki sharbat).',
+			],
+			description:
+				"Foydali – Temir, vitamin A va protein boyligi – sog'liq uchun ajoyib!",
+			benefits:
+				"Anemiya oldini olish, ko'z sog'ligini yaxshilash, immunitetni mustahkamlash",
+		},
+		'Kartoshka fri': {
+			image: './images1/Fri.png',
+			price: "15,000 so'm",
+			characteristics: ['Klassik qarsildoq kartoshka'],
+			description:
+				'Siz yumshoq va mazali marinadlangan tovuq sonlarini qidiryapsizmi? Bizda har biri maxsus sous va ziravorlar bilan marinadlangan, yangi va sifatli tovuq sonlari mavjud!',
+			benefits:
+				"Tayyor pishirish, restoran ta'mi, oilaviy ziyofatlar uchun ideal",
+		},
+		'Oilaviy Set': {
+			image: './images1/Family set.png',
+			price: "70,000 so'm",
+			characteristics: [
+				'6 ta kotlet: tovuqli, pishloqli (har xil)',
+				'2 xil garnir: kartoshka fri + yaltirab turgan, ko‘kat sepilgan grechka',
+				'2 xil salat: coleslaw + yangi sabzavotli salat',
+				'1 litr kompot',
+			],
+			description:
+				'Yumshoq va mazali tovuq bedri - sizning oilangiz uchun ajoyib tanlov!',
+			benefits: 'Parhez ovqatlar uchun ideal, yuqori protein, past kaloriya',
+		},
+		'Big box': {
+			image: './images1/BigBox.png',
+			price: "45,000 so'm",
+			characteristics: [
+				'1 dona Crispy chicken – oltin rangda, qarsildoq qovurilgan.',
+				'1 dona burger – klassik, go‘shtli yoki tovuqli variantda.',
+				'Fri kartoshka – qizargan, issiq.',
+				'0.5L ichimlik – plastik shishada (cola, choy yoki sharbat).',
+			],
+			description:
+				"Protein va temir boyligi bilan to'ldirilgan tovuq yurak - sog'liq uchun foydali!",
+			benefits: 'Yurak-qon tomir tizimini mustahkamlash, energiya berish',
+		},
+		'Kartoshka pyure': {
+			image: './images1/Mashed.png',
+			price: "10,000 so'm",
+			characteristics: [
+				'Yumshoq, kremday silliq kartoshka pyuresi',
+				'Ustidan quyilgan iliq, quyuq gravy sousi (go‘sht suvi asosida)',
+				// 'Restoran sifatida',
+				// 'Tayyor pishirish',
+			],
+			description:
+				"Maxsus marinad bilan tayyorlangan okorochka - yangi ta'm va mazali!",
+			benefits: "Restoran ta'mi uyda, maxsus retsept, oilaviy ziyofatlar uchun",
+		},
+		'Fitness Set': {
+			image: './images1/Fisness set.png',
+			price: "35,000 so'm",
+			characteristics: [
+				'Tovuqli parhez kotlet – 2 dona, yog‘siz, soddaroq usulda pishirilgan.',
+				'Grechka yoki jigarrang guruch – murakkab uglevod manbai.',
+				'Ismaloq yoki brokkoli salati – ko‘katlar asosida, vitaminlarga boy.',
+				'Limonli suv – tetiklashtiruvchi, 0.5 l plastik idishda.',
+			],
+			description:
+				"Yumshoq va yog'siz tovuq file - parhez ovqatlar uchun ideal!",
+			benefits: "Ozish uchun ideal, yuqori protein, past yog' miqdori",
+		},
+		'Family bucket': {
+			image: './images1/FamilyBucket.jpg',
+			price: "150,000 so'm",
+			characteristics: [
+				'8 dona crispy chicken – oltin rangda, qarsildoq.',
+				'2 quti fri – katta porsiyada, qizarib pishgan.',
+				'2 quti salat – coleslaw yoki yangi sabzavotli variantlar.',
+				' dona 1L ichimlik – plastik shishalarda (cola, choy yoki sharbat).',
+			],
+			description:
+				"Protein boyligi bilan to'ldirilgan tovuq serdechka - sog'liq uchun foydali!",
+			benefits:
+				"Immunitetni mustahkamlash, energiya berish, sog'liqni yaxshilash",
+		},
+		'Qarsildoq tovuq': {
+			image: './images1/crispy.jpg',
+			price: "60,000 so'm/5 dona",
+			characteristics: [
+				"qarsildoq qovurilgan tovuq filesi bo'laklari",
+				// "Restoran ta'mi",
+				// 'Maxsus tayyorlangan',
+				// "Yangi ta'm",
+			],
+			description:
+				"Maxsus KFC retseptida tayyorlangan tovuq - restoran ta'mi uyda!",
+			benefits:
+				"Restoran ta'mi, maxsus marinad, oilaviy ziyofatlar uchun ajoyib",
+		},
+		'Tovuq qanotlari': {
+			image: './images/Krilishki-Siyob.jpg',
+			price: "42,000 so'm/kg",
+			characteristics: [
+				'Yumshoq',
+				'Mazali',
+				'Oilaviy ziyofatlar uchun',
+				'Oson pishirish',
+			],
+			description:
+				'Yumshoq va mazali tovuq qanotlari - oilaviy ziyofatlar uchun ajoyib!',
+			benefits: "Oilaviy ziyofatlar uchun ideal, oson pishirish, mazali ta'm",
+		},
+		'Twister roll': {
+			image: './images1/twister.png',
+			price: "40,000 so'm",
+			characteristics: [
+				'Twister roll – lavash ichida tovuq go‘shti, sabzavot va sous bilan.',
+				'Fri – qarsildoq kartoshka.',
+				'0.5L ichimlik – plastik shishada (cola, choy yoki sharbat).',
+			],
+			description:
+				"Protein va mineral boyligi bilan to'ldirilgan tovuq sangdon!",
+			benefits:
+				"Sog'liqni yaxshilash, energiya berish, immunitetni mustahkamlash",
+		},
+		Coleslaw: {
+			image: './images1/Coleslaw.png',
+			price: "15,000 so'm",
+			characteristics: [
+				'Coleslaw — mayda to‘g‘ralgan karam va sabzi aralashmasi, odatda mayonez yoki yengil sous bilan tayyorlanadigan salat.',
+			],
+			description: "Maxsus o'tkir sous bilan marinadlangan tovuq mahsulotlari!",
+			benefits: "Yangi ta'm, o'tkir sevuvchilar uchun, maxsus marinad",
+		},
+		'Butun tovuq': {
+			image: './images/tovuq.jpg',
+			price: "80,000 so'm/dona",
+			characteristics: [
+				"To'liq butun",
+				'Oilaviy ziyofatlar uchun',
+				"Yangi va sog'lom",
+				'Yuqori sifatli',
+			],
+			description:
+				"To'liq butun tovuq - oilaviy ziyofatlar uchun ideal tanlov!",
+			benefits: "Oilaviy ziyofatlar uchun ideal, to'liq mahsulot, yuqori sifat",
+		},
+		'Spicy chicken': {
+			image: './images1/Spicy.png',
+			price: "65,000 so'm/5 dona",
+			characteristics: ['Achchiq sousda marinadlangan, qovurilgan tovuq'],
+			description: 'Maxsus tayyorlangan tovuq tushka - restoran sifatida!',
+			benefits:
+				'Restoran sifatida, maxsus tayyorlangan, oilaviy ziyofatlar uchun',
+		},
+		'Parhez tovuq': {
+			image: './images/Tovuq-parhez-Siyob.jpg',
+			price: "68,000 so'm/kg",
+			characteristics: [
+				'Parhez uchun',
+				"Yog'siz",
+				'Yuqori protein',
+				'Ozish uchun ideal',
+			],
+			description:
+				'Ozish va parhez uchun maxsus tayyorlangan tovuq mahsulotlari!',
+			benefits:
+				'Ozish uchun ideal, parhez ovqatlar, yuqori protein, past kaloriya',
+		},
+		'Tovuq ichaklari': {
+			image: './images/Tovuq-goshti-tanlash.jpg',
+			price: "32,000 so'm/kg",
+			characteristics: [
+				'Protein boy',
+				'Mazali',
+				"Sog'liq uchun foydali",
+				'Oson hazm',
+			],
+			description:
+				"Protein boyligi bilan to'ldirilgan tovuq ichaklari - mazali va foydali!",
+			benefits: "Protein boyligi, sog'liq uchun foydali, mazali ta'm",
+		},
+		'Chesnochniy sous': {
+			image: './images1/smetanaga.jpg',
+			price: "15,000 so'm",
+			characteristics: [
+				'Yog’da oq sedana bilan qovurilgan chesnokni snetanaga aralashtirib ukrop sepilib tayyorlanadigan sous',
+			],
+			description:
+				"Maxsus marinad bilan tayyorlangan tovuq qanotlari - yangi ta'm!",
+			benefits: "Tayyor pishirish, yangi ta'm, oilaviy ziyofatlar uchun ideal",
+		},
+		'Tovuq oyoqlari': {
+			image: './images/Golen-Siyob.jpg',
+			price: "28,000 so'm/kg",
+			characteristics: [
+				'Yumshoq',
+				'Mazali',
+				"An'anaviy taomlar",
+				'Oson pishirish',
+			],
+			description:
+				"Yumshoq va mazali tovuq oyoqlari - an'anaviy taomlar uchun!",
+			benefits: "An'anaviy taomlar, oson pishirish, mazali ta'm",
+		},
+		'Tovuq katlet': {
+			image: './images1/kotlet.png',
+			price: "20,000 so'm/4 dona",
+			characteristics: [
+				'Parhezbop, yengil va oqsilga boy',
+
+			],
+			description:
+				'Tovuq mahsulotlari bilan birga ishlatish uchun maxsus tayyorlangan sous!',
+			benefits: "Yangi ta'm, restoran sifatida, maxsus retsept",
+		},
+		"Tovuq o'pkasi": {
+			image: './images/Jigar-Siyob.jpg',
+			price: "34,000 so'm/kg",
+			characteristics: [
+				'Protein boy',
+				"Sog'liq uchun foydali",
+				'Mazali',
+				'Oson hazm',
+			],
+			description:
+				"Protein boyligi bilan to'ldirilgan tovuq o'pkasi - sog'liq uchun foydali!",
+			benefits: "Sog'liq uchun foydali, protein boyligi, energiya berish",
+		},
+	}
+
+	// Modal functionality
+	const productModal = new bootstrap.Modal(document.getElementById('productModal'))
+
+	// Add click event listeners to product cards
+	productCards.forEach(card => {
+		card.addEventListener('click', function() {
+			const productTitle = this.querySelector('.card-title').textContent
+			const productInfo = productData[productTitle]
+			
+			if (productInfo) {
+				// Update modal content
+				document.getElementById('modalImage').src = productInfo.image
+				document.getElementById('modalTitle').textContent = productTitle
+				document.getElementById('modalPrice').textContent = productInfo.price
+				// document.getElementById('modalDescription').textContent = productInfo.description
+				// document.getElementById('modalBenefits').textContent = productInfo.benefits
+				
+				// Update characteristics list
+				const characteristicsList = document.getElementById('modalCharacteristics')
+				characteristicsList.innerHTML = ''
+				productInfo.characteristics.forEach(char => {
+					const li = document.createElement('li')
+					li.innerHTML = `<i class="fas fa-check text-success me-2"></i>${char}`
+					characteristicsList.appendChild(li)
+				})
+				
+				// Show modal
+				productModal.show()
+			}
+		})
+	})
+
+	// Advice filtering functionality
+	const adviceFilterButtons = document.querySelectorAll('.advice-filter')
+	const adviceCards = document.querySelectorAll('.advice-card')
+
+	adviceFilterButtons.forEach(button => {
+		button.addEventListener('click', function() {
+			// Remove active class from all buttons
+			adviceFilterButtons.forEach(btn => btn.classList.remove('active'))
+			// Add active class to clicked button
+			this.classList.add('active')
+
+			const filterValue = this.getAttribute('data-category')
+
+			adviceCards.forEach(card => {
+				if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+					card.style.display = 'block'
+					card.style.animation = 'slideInUp 0.6s ease-out'
+				} else {
+					card.style.display = 'none'
+				}
+			})
+		})
+	})
+
+	// Load more advice function
+	window.loadMoreAdvice = function() {
+		// This function can be expanded to load more advice articles
+		alert('Ko\'proq maslahatlar tez orada qo\'shiladi!')
+	}
+
+
+	// Show advice modal function
+	window.showAdviceModal = function(type) {
+		const adviceContent = {
+			health: {
+				title: 'Tovuq go\'shtining sog\'liq uchun foydalari',
+				content: `
+					<h5>Asosiy foydalar:</h5>
+					<ul>
+						<li><strong>Yuqori protein miqdori:</strong> 100g tovuq go\'shtida 25-30g protein mavjud</li>
+						<li><strong>Vitamin B kompleksi:</strong> B6, B12, niacin va riboflavin boyligi</li>
+						<li><strong>Mineral boyligi:</strong> Temir, fosfor, selen va sink</li>
+						<li><strong>Past yog\' miqdori:</strong> Parhez ovqatlar uchun ideal</li>
+						<li><strong>Oson hazm:</strong> Boshqa go\'sht turlariga nisbatan osonroq hazm bo\'ladi</li>
+					</ul>
+					<h5>Sog\'liq uchun foydalari:</h5>
+					<ul>
+						<li>Mushak massasini oshirish</li>
+						<li>Immunitetni mustahkamlash</li>
+						<li>Yurak-qon tomir tizimini yaxshilash</li>
+						<li>Anemiya oldini olish</li>
+						<li>Ko\'z sog\'ligini yaxshilash</li>
+					</ul>
+				`
+			},
+			marinad: {
+				title: 'Tovuq go\'shtini marinadlashning sirlari',
+				content: `
+					<h5>Asosiy marinad retsepti:</h5>
+					<ul>
+						<li><strong>Asosiy ingredientlar:</strong> Yogurt, limon sharbati, sarimsoq, ziravorlar</li>
+						<li><strong>Vaqt:</strong> Kamida 2 soat, eng yaxshi natija uchun 4-6 soat</li>
+						<li><strong>Harorat:</strong> Sovuq joyda saqlash kerak</li>
+					</ul>
+					<h5>Maxsus retseptlar:</h5>
+					<ul>
+						<li><strong>O\'tkir marinad:</strong> Qalampir, sarimsoq, limon</li>
+						<li><strong>Shirin marinad:</strong> Asal, soya sousi, sarimsoq</li>
+						<li><strong>Italyan marinad:</strong> Zaytun moyi, oregano, sarimsoq</li>
+					</ul>
+					<h5>Maslahatlar:</h5>
+					<ul>
+						<li>Marinadlangan go\'shtni pishirishdan oldin marinaddan tozalang</li>
+						<li>Ishlatilgan marinadni qayta ishlatmaslik kerak</li>
+						<li>Marinadlash vaqtini haddan oshirmaslik kerak</li>
+					</ul>
+				`
+			},
+			calories: {
+				title: 'Tovuq go\'shtidagi kaloriya miqdori',
+				content: `
+					<h5>100g tovuq go\'shti uchun kaloriya:</h5>
+					<ul>
+						<li><strong>Tovuq ko\'kragi (yog\'siz):</strong> 165 kaloriya</li>
+						<li><strong>Tovuq soni:</strong> 185 kaloriya</li>
+						<li><strong>Tovuq qanoti:</strong> 203 kaloriya</li>
+						<li><strong>Tovuq bedri:</strong> 155 kaloriya</li>
+						<li><strong>Tovuq oyoqlari:</strong> 215 kaloriya</li>
+					</ul>
+					<h5>Parhez uchun maslahatlar:</h5>
+					<ul>
+						<li>Eng kam kaloriya: tovuq ko\'kragi (yog\'siz)</li>
+						<li>Eng ko\'p protein: tovuq ko\'kragi</li>
+						<li>Eng kam yog\': tovuq ko\'kragi va soni</li>
+						<li>Ozish uchun ideal: tovuq ko\'kragi va bedri</li>
+					</ul>
+					<h5>Kunlik ehtiyoj:</h5>
+					<ul>
+						<li>Kattalar uchun: 150-200g tovuq go\'shti</li>
+						<li>Bolalar uchun: 100-150g tovuq go\'shti</li>
+						<li>Parhezda: 200-250g tovuq go\'shti</li>
+					</ul>
+				`
+			}
+		}
+
+		const advice = adviceContent[type]
+		if (advice) {
+			// Create and show advice modal
+			const modalHtml = `
+				<div class="modal fade" id="adviceModal" tabindex="-1">
+					<div class="modal-dialog modal-lg">
+						<div class="modal-content">
+							<div class="modal-header bg-primary text-white">
+								<h5 class="modal-title">${advice.title}</h5>
+								<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+							</div>
+							<div class="modal-body">
+								${advice.content}
+							</div>
+							<div class="modal-footer">
+								<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Yopish</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			`
+			
+			// Remove existing modal if any
+			const existingModal = document.getElementById('adviceModal')
+			if (existingModal) {
+				existingModal.remove()
+			}
+			
+			// Add new modal to body
+			document.body.insertAdjacentHTML('beforeend', modalHtml)
+			
+			// Show modal
+			const adviceModal = new bootstrap.Modal(document.getElementById('adviceModal'))
+			adviceModal.show()
+		}
+	}
+})
+
+    </script>
+</body>
+</html>
